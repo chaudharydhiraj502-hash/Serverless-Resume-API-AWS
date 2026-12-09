@@ -1,0 +1,44 @@
+{
+  "personal": {
+    "full_name": "YOUR NAME",
+    "professional_title": "Cloud / Software Engineering Student",
+    "email": "your.email@example.com",
+    "phone": "REPLACE_WITH_PHONE",
+    "location": "City, State, Country",
+    "summary": "Replace this placeholder with a concise professional summary."
+  },
+  "experience": [
+    {
+      "company": "Example Organization",
+      "role": "Project Intern (Placeholder)",
+      "start_date": "2026-01",
+      "end_date": "2026-03",
+      "description": "Replace with verified responsibilities and achievements."
+    }
+  ],
+  "education": [
+    {
+      "institution": "YOUR COLLEGE",
+      "degree": "B.Sc. Computer Science",
+      "start_year": "2023",
+      "end_year": "2027",
+      "details": "Replace with your actual education details."
+    }
+  ],
+  "skills": {
+    "programming": [
+      "Python",
+      "Java",
+      "SQL"
+    ],
+    "cloud": [
+      "AWS Lambda",
+      "API Gateway",
+      "DynamoDB"
+    ],
+    "tools": [
+      "Git",
+      "GitHub"
+    ]
+  }
+}

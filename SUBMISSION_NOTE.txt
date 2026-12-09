@@ -1,0 +1,11 @@
+Assignment: Deploy a Serverless Resume API on AWS
+
+Includes:
+- API Gateway REST API with GET /personal, /experience, /education, /skills
+- Python Lambda backend reading section records from DynamoDB
+- DynamoDB table with PK (partition key) and SK (sort key)
+- API key, usage plan, request throttling and monthly quota
+- AWS SAM / CloudFormation infrastructure template
+- JSON resume seed file, seeding script, local unit tests and architecture diagram
+
+Replace all placeholder resume fields with accurate details before deployment. The API key is a secret; never commit its value to GitHub.

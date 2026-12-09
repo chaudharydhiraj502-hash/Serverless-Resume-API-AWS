@@ -1,0 +1,8 @@
+flowchart LR
+    C[Resume API Client] -->|HTTPS + x-api-key| APIGW[Amazon API Gateway REST API]
+    APIGW --> UP[API Key + Usage Plan\nThrottle and Monthly Quota]
+    APIGW --> L[Python AWS Lambda]
+    L -->|GetItem PK=RESUME, SK=section| D[(Amazon DynamoDB)]
+    J[resume.json] --> SEED[Seed Script]
+    SEED --> D
+    L --> CW[CloudWatch Logs]
